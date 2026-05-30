@@ -1,0 +1,16 @@
+pandas
+numpy
+scikit-learn
+streamlit
+chromadb
+sentence-transformers
+fpdf
+plotly
+matplotlib
+seaborn
+joblib
+python-dotenv
+imbalanced-learn
+sqlalchemy
+pymysql
+cryptography
